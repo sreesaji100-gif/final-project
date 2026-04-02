@@ -1,0 +1,16 @@
+<h2>Pay Your Bill</h2>
+<form id="payment-form">
+    <script
+        src="https://checkout.razorpay.com/v1/checkout.js"
+        data-key="{{ RAZORPAY_KEY_ID }}"
+        data-amount="{{ payment.amount }}"
+        data-currency="INR"
+        data-order_id="{{ payment.id }}"
+        data-buttontext="Pay Now"
+        data-name="Hospital Management"
+        data-description="Patient Payment"
+        data-prefill.name="{{ request.user.first_name }}"
+        data-prefill.email="{{ request.user.email }}"
+        data-theme.color="#F37254">
+    </script>
+</form>
